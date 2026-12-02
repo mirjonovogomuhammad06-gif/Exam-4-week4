@@ -2,6 +2,9 @@
     margin: 0;
     padding: 0;
 }
+body{
+    background-color: rgb(245, 244, 255);
+}
 .header{
     max-width: 1200px;
     margin: auto;
@@ -9,6 +12,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px 0;
+    
 }
 .vk{
     border: 1px solid rgba(225, 222, 252, 1);
@@ -46,9 +50,80 @@
 .p{
     color: rgba(175, 172, 201, 1);
 }
+.section1{
+    max-width: 1200px;
+    margin: auto;
 
-
-
+}
+.top_text{
+    display: flex;
+    gap: 100px;
+    margin-top: 20px;
+    
+}
+.p_in_text{
+    color: rgba(134, 130, 167, 1);
+}
+.p_in_text1{
+    color: rgba(91, 69, 255, 1);
+}
+.box_center{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+.left1 h1{
+    font-size: 46px;
+}
+.left1 p{
+    font-size: 20px;
+}
+.input{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.inp1{
+    width: 443px;
+    background-color: rgba(232, 229, 251, 1);
+    padding: 15px 0;
+    border: none;
+    border-radius: 15px 15px 15px 50px;
+    padding-left: 50px;
+    outline: none;
+}
+.img1{
+    position: absolute;
+    left: 25px;
+}
+.bt2{
+    border: none;
+    background-color: rgba(91, 69, 255, 1);
+    color: white;
+    width: 200px;
+    padding: 15px 0;
+    border-radius: 15px 50px 15px 50px;
+    position: absolute;
+    left: 320px;
+}
+.left1{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.box_bottom{
+    display: flex;
+    justify-content: space-between;
+}
+.box_in_bottim{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 15px;
+    padding: 15px 40px;
+}
 @media (max-width:500px){
     .center, .right{
         display: none;
@@ -62,4 +137,45 @@
     .left{
         gap: 10px;
     }
+    .top_text{
+        display: none;
+    }
+    .box_center{
+       flex-direction: column;
+       text-align: center;
+       gap: 100px;
+    }
+    .inp1{
+     width: 80%;
+     margin: auto;
+     border-radius: 15px 50px 15px 50px;
+    }
+    .bt2{
+        left: 25px;
+        top: 60px;
+        width: 90%;
+    }
+    .img1{
+        left: 40px;
+    }    
+    .img_in_center{
+        width: 100%;
+        margin: auto;
+      }
+      .box_bottom{
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+        gap: 20px;
+        
+      }
+      .box_in_bottim{
+        padding: 30px;
+      }
+      .left1 h1{
+        font-size: 30px;
+      }
+      .left1 p{
+        font-size: 16px;
+      }
 }
