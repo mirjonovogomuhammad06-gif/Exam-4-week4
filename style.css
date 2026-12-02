@@ -2,3 +2,64 @@
     margin: 0;
     padding: 0;
 }
+.header{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.vk{
+    border: 1px solid rgba(225, 222, 252, 1);
+    border-radius: 12px;
+    padding: 12px;
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.center{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.right, .right1{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.bt1{
+    border: none;
+    background-color: rgba(45, 188, 124, 1);
+    border-radius: 15px 15px 15px 30px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 10px;
+}
+.right1{
+    display: none;
+}
+.p{
+    color: rgba(175, 172, 201, 1);
+}
+
+
+
+@media (max-width:500px){
+    .center, .right{
+        display: none;
+    }
+    .right1{
+        display: block;
+    }
+    .header{
+        padding: 15px 10px;
+    }
+    .left{
+        gap: 10px;
+    }
+}
