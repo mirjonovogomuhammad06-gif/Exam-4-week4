@@ -402,6 +402,7 @@ span{
     .center, .right{
         display: none;
     }
+   
     .right1{
         display: block;
     }
@@ -510,9 +511,7 @@ span{
      .section4,.box_left2{
         flex-direction: column;
      }
-     .p{
-        display: none;
-     }
+     
      .img2{
       width: 100%;
       margin: auto;
@@ -603,7 +602,7 @@ span{
     }
     .box_footer{
         flex-direction: column;
-        gap: 20px;
+        gap:30px
         
     }
     .text_footer{
